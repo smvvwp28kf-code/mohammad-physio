@@ -120,7 +120,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('bookingForm').addEventListener('submit',function(e){
  e.preventDefault();
  // استبدل الرقم التالي برقم واتسابك مع رمز الأردن 962، بدون + أو أصفار البداية.
- const whatsappNumber='0781974711;
+ const whatsappNumber='962781974711;
  if(whatsappNumber.includes('X')){alert('الموقع جاهز. أضف رقم واتسابك في إعدادات الموقع قبل استقبال الحجوزات.');return;}
  const v=id=>document.getElementById(id).value;
  const msg=`طلب حجز جديد%0Aالاسم: ${encodeURIComponent(v('name'))}%0Aالهاتف: ${encodeURIComponent(v('phone'))}%0Aالخدمة: ${encodeURIComponent(v('service'))}%0Aالتاريخ: ${encodeURIComponent(v('date'))}%0Aالوقت: ${encodeURIComponent(v('time'))}%0Aالمنطقة: ${encodeURIComponent(v('area'))}%0Aملاحظات: ${encodeURIComponent(v('notes'))}`;
